@@ -216,3 +216,5 @@ During development, the **Code0 / CodeZero (`frigga.code0`)** VS Code extension 
 
 ### 4. Report New Incident Workflow
 ![OpsPulse Report Incident Modal](docs/screenshots/04-report-incident-modal.png)
+#   o p s p u l s e - m e r n  
+ 
